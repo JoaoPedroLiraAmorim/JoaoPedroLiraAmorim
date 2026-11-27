@@ -19,8 +19,8 @@
 ## 🧑‍💻 Sobre mim
 
 - 📍 São José dos Campos–SP.
-- 🎓 Estudante do **Ensino Médio Técnico em Desenvolvimento de Sistemas**, com conclusão prevista para dezembro de 2026.
-- 💼 **Seis meses de experiência em estágio de Engenharia de Software na Vitae Brasil**, com atividades de documentação e suporte em TI.
+- 🎓 **Ensino Médio Técnico em Desenvolvimento de Sistemas**.
+- 💼 **Seis meses de experiência em estágio de Engenharia de Software na Vitae Brasil**.
 - ⚙️ Foco em **desenvolvimento web e backend**, APIs REST e integração com bancos de dados.
 - 🌱 Aprendendo na prática, com interesse em automações, autenticação e uso de IA como apoio ao desenvolvimento.
 - 🚀 Buscando oportunidades para contribuir com projetos reais e aprender com equipes de tecnologia.
@@ -46,12 +46,11 @@
   &nbsp;
   <img alt="Git" title="Git" width="42" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
   &nbsp;
-  <img alt="VS Code" title="VS Code" width="42" height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
 </p>
 
 <p align="center">
   <strong>HTML · CSS · JavaScript · Node.js · Python</strong><br />
-  MySQL · PostgreSQL · Firebase · Git · VS Code
+  MySQL · PostgreSQL · Firebase · Git 
 </p>
 
 <p align="center">
